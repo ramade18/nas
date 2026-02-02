@@ -1,0 +1,8 @@
+
+{
+  "name": "GiveBack - Community Sharing Platform",
+  "description": "A platform connecting donors with those in need. Users can donate items for free, and receivers can claim them after watching two short ads to support the platform.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
